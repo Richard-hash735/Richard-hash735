@@ -1,0 +1,67 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="tsT`3kdH-kZoAJw_:$~;" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="2/M[liU[JllfNP2H+.Q]"><field name="LEDS">`
+        . # . # . 
+        # # # # # 
+        # # # # # 
+        . # # # . 
+        . . # . .
+        `</field><next><block type="device_show_leds" id="Qz-BYjC`u,$z1Nz0quak"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="?SxoV6+l-PWxjEz4eF.e"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . # . # . 
+        . . # . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="*:_G?JTFAo)e^=-YG.q0"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="pNCG=AFO:HHe*rJiphL*"><field name="LEDS">`
+        . . # . . 
+        . # # # . 
+        # # # # # 
+        # # # # # 
+        . # . # .
+        `</field><next><block type="device_show_leds" id="Vm(-|Y2+@[EsmS41gIsk"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="NNmFy@QnZ#GI|2#:fjpW"><field name="LEDS">`
+        . . # . . 
+        . # # # # 
+        # # # # . 
+        . # # # # 
+        . . # . .
+        `</field><next><block type="device_show_leds" id="AjN{}q+*P#r=PdvMb]!I"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="mKa;Ts8%WPovrt7ZBFsH"><field name="LEDS">`
+        . # # . . 
+        # # # # . 
+        . # # # # 
+        # # # # . 
+        . # # . .
+        `</field><next><block type="device_show_leds" id="wLBQJGz^Q?RNc6{C:th%"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="1OYNbB!09o*{Z-tVAxkP"><field name="LEDS">`
+        . # . # . 
+        # # # # # 
+        # . # . # 
+        . # . # . 
+        . . # . .
+        `</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
